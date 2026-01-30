@@ -1,11 +1,11 @@
 package com.example.countryfinder
 
-import com.example.countryfinder.Data
+
 import com.google.gson.annotations.SerializedName
 
-data class CountryServiceResponse(
+data class CountriesServiceResponse(
     @SerializedName("data")
-    val `data`: Data,
+    val `data`: List<Data>,
     @SerializedName("message")
     val message: String,
     @SerializedName("statusCode")

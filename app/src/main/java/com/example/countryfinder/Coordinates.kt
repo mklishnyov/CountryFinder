@@ -1,5 +1,6 @@
 package com.example.countryfinder
 
+
 import com.google.gson.annotations.SerializedName
 
 data class Coordinates(
